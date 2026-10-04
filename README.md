@@ -54,9 +54,9 @@ The choice of model for implementation may need to be dynamic based on the compl
 > [!NOTE]
 > Initial testing suggests that when completing more complex tasks such as the creation of the initial architecture, Claude Sonnet 4.6 is more effective. Qwen 3.6 and Gemma 4 running locally on Ollama, and GPT-5 Mini and Haiku 4.5 running on GitHub Copilot all struggled to follow guidance specified in the custom instructions, skills and agents.
 
-### Awsome GitHub Copilot
+### Awesome GitHub Copilot
 
-I am selecting useful add-ons from the [Awsome GitHub Copilot](https://awesome-copilot.github.com/) collection, which can be installed using the GitHub CLI.
+I am selecting useful add-ons from the [Awesome GitHub Copilot](https://awesome-copilot.github.com/) collection, which can be installed using the GitHub CLI.
 
 ### OWASP security review and remediation
 
@@ -95,7 +95,7 @@ Details of my personal system are below.
 
 ### :floppy_disk: System Configuration
 
-#### Ollama 
+#### Ollama
 
 Follow the [Ollama documentation](https://docs.ollama.com/) to install and configure Ollama on your system. 
 
